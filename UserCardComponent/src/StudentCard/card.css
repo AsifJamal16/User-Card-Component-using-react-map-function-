@@ -1,0 +1,104 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+}
+body{
+  background-color: #333;
+}
+.inputForm{
+  height: 500px;
+  width: 400px;
+  background-color:#555;
+  margin: 100px auto;
+  border: 1px solid gray;
+  border-radius: 12px;
+}
+.inputForm h1{
+  text-align: center;
+  color: white;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+input{
+  height: 40px;
+  width: 360px;
+  margin-left: 20px;
+  border: none;
+  border-radius: 5px;
+  padding-left: 6px;
+  font-size: 16px;
+  color: #111;
+  font-weight: bolder;
+}
+input:focus{
+  outline: none;
+}
+textarea{
+  height: 130px;
+  width: 360px;
+  margin-left: 20px;
+  border: none;
+  border-radius: 12px;
+  min-height: 130px;
+  max-height: 170px;
+  max-width: 360px;
+  min-width: 360px;
+  font-size: 16px;
+  font-weight: bold;
+  padding-left: 8px;
+  padding-top: 10px;
+  color: #111;
+}
+textarea:focus{
+  outline: none;
+}
+button{
+  height: 40px;
+  width: 360px;
+  margin-left: 20px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bolder;
+  cursor: pointer;
+  color: #111;
+}
+
+.users{
+  width: 90%;
+  margin-left: 5%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.userCard{
+  height: 450px;
+  width: 400px;
+  border: 1px solid gray;
+  border-radius: 12px;
+}
+img{
+  height: 200px;
+  width: 200px;
+  margin-left: 100px;
+  margin-top: 30px;
+  border-radius: 12px;
+}
+.studentName{
+  text-align: center;
+  margin-top: 10px;
+  font-size: 35px;
+  color: white;
+}
+.studentRole{
+  margin-left: 12px;
+}
+.userCard h3{
+  margin-left: 10px;
+  margin-top: 20px;
+  word-break: break-all;
+  padding-right: 8px;
+}
